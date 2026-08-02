@@ -15,6 +15,24 @@ properties = [
     }
 ]
 
+units = [
+    {
+        "id": 1,
+        "property_id": 1,
+        "name": "Basement - 1",
+        "floor": "Basement",
+        "status": "Occupied"
+    },
+    {
+        "id": 2,
+        "property_id": 1,
+        "name": "Ground Floor - 1",
+        "floor": "Ground Floor",
+        "status": "Vacant"
+        
+    }
+]
+
 @app.get("/")
 def home():
     return {
@@ -24,3 +42,7 @@ def home():
 @app.get("/properties")
 def get_properties():
     return properties
+
+@app.get("/units")
+def get_units():
+    return units
