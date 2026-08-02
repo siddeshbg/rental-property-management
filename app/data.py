@@ -27,5 +27,20 @@ units = [
         "floor": "Ground Floor",
         "status": "Vacant"
         
+    },
+    {
+        "id": 3,
+        "property_id": 2,
+        "name": "Ground Floor",
+        "floor": "Ground Floor",
+        "status": "Occupied"
+    },
+    {
+        "id": 4,
+        "property_id": 2,
+        "name": "First Floor",
+        "floor": "First Floor",
+        "status": "Occupied"
     }
+
 ]
