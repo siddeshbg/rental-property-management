@@ -1,15 +1,16 @@
+from app.models import Property
 
 properties = [
-    {
-        "id": 1,
-        "name": "Bellandur Commercial",
-        "city": "Bengaluru"
-    },
-    {
-        "id": 2,
-        "name": "Kalkere",
-        "city": "Bengaluru"
-    }
+    Property(
+        id=1,
+        name="Bellandur Commercial",
+        city="Bengaluru"
+    ),
+    Property(
+        id=2,
+        name="Pitrukrupa",
+        city="Bengaluru"
+    )
 ]
 
 units = [
